@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\pages\\loadpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\pages\\loadpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\pages\\menus.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\pages\\menus.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\wwwroot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\wwwroot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\models\\menucategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\models\\menucategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\models\\outlet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\models\\outlet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\models\\outletopeningtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\models\\outletopeningtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\models\\openingday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\models\\openingday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\models\\facility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\models\\facility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshop\\bellsfishshop\\bellsfishshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{36FF1BA5-D900-4802-B5E3-6AEF9D8CB06E}|BellsFishShop\\BellsFishShop.csproj|solutionrelative:bellsfishshop\\bellsfishshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadPage.razor",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Pages\\LoadPage.razor",
+              "RelativeDocumentMoniker": "BellsFishShop\\Pages\\LoadPage.razor",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Pages\\LoadPage.razor",
+              "RelativeToolTip": "BellsFishShop\\Pages\\LoadPage.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-17T08:07:07.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "BellsFishShop\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Pages\\Home.razor",
+              "RelativeToolTip": "BellsFishShop\\Pages\\Home.razor",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAGwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-14T08:40:02.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainLayout.razor.css",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Layout\\MainLayout.razor.css",
+              "RelativeDocumentMoniker": "BellsFishShop\\Layout\\MainLayout.razor.css",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Layout\\MainLayout.razor.css",
+              "RelativeToolTip": "BellsFishShop\\Layout\\MainLayout.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-12-06T00:49:39.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Outlet.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\Outlet.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Models\\Outlet.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\Outlet.cs",
+              "RelativeToolTip": "BellsFishShop\\Models\\Outlet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:47:38.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OutletOpeningTime.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\OutletOpeningTime.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Models\\OutletOpeningTime.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\OutletOpeningTime.cs",
+              "RelativeToolTip": "BellsFishShop\\Models\\OutletOpeningTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:47:13.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OpeningDay.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\OpeningDay.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Models\\OpeningDay.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\OpeningDay.cs",
+              "RelativeToolTip": "BellsFishShop\\Models\\OpeningDay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:47:10.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Models\\MenuItem.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\MenuItem.cs",
+              "RelativeToolTip": "BellsFishShop\\Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:47:06.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuCategory.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\MenuCategory.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Models\\MenuCategory.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\MenuCategory.cs",
+              "RelativeToolTip": "BellsFishShop\\Models\\MenuCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:47:04.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\Menu.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Models\\Menu.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\Menu.cs",
+              "RelativeToolTip": "BellsFishShop\\Models\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:47:02.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Facility.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\Facility.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Models\\Facility.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\Facility.cs",
+              "RelativeToolTip": "BellsFishShop\\Models\\Facility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:47:01.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Models\\Contact.cs",
+              "RelativeToolTip": "BellsFishShop\\Models\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:46:58.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BellsFishShop\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BellsFishShop\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T00:41:38.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NavMenu.razor.css",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Layout\\NavMenu.razor.css",
+              "RelativeDocumentMoniker": "BellsFishShop\\Layout\\NavMenu.razor.css",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Layout\\NavMenu.razor.css",
+              "RelativeToolTip": "BellsFishShop\\Layout\\NavMenu.razor.css",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-12-06T00:50:11.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menus.razor",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Pages\\Menus.razor",
+              "RelativeDocumentMoniker": "BellsFishShop\\Pages\\Menus.razor",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Pages\\Menus.razor",
+              "RelativeToolTip": "BellsFishShop\\Pages\\Menus.razor",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAAEBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T01:02:20.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "BellsFishShop\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\index.html",
+              "RelativeToolTip": "BellsFishShop\\wwwroot\\index.html",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEMAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2024-12-06T18:53:26.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\appsettings.json",
+              "RelativeDocumentMoniker": "BellsFishShop\\wwwroot\\appsettings.json",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\appsettings.json",
+              "RelativeToolTip": "BellsFishShop\\wwwroot\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-06T00:45:41.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Program.cs",
+              "RelativeDocumentMoniker": "BellsFishShop\\Program.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Program.cs",
+              "RelativeToolTip": "BellsFishShop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T00:41:50.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "BellsFishShop\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "BellsFishShop\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T00:41:21.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\libman.json",
+              "RelativeDocumentMoniker": "BellsFishShop\\libman.json",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\libman.json",
+              "RelativeToolTip": "BellsFishShop\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-06T00:40:06.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BellsFishShop.csproj",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\BellsFishShop.csproj",
+              "RelativeDocumentMoniker": "BellsFishShop\\BellsFishShop.csproj",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\BellsFishShop.csproj",
+              "RelativeToolTip": "BellsFishShop\\BellsFishShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-06T00:37:41.192Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

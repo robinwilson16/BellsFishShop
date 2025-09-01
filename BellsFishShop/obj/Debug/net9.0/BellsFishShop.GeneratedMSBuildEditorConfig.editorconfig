@@ -1,0 +1,93 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = browser
+build_property.RootNamespace = BellsFishShop
+build_property.RootNamespace = BellsFishShop
+build_property.ProjectDir = C:\Users\robin.wilson\source\repos\BellsFishShop\BellsFishShop\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\robin.wilson\source\repos\BellsFishShop\BellsFishShop
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Layout/LoginDisplay.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XExvZ2luRGlzcGxheS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Layout/RedirectToLogin.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XFJlZGlyZWN0VG9Mb2dpbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/AboutBells.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXRCZWxscy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/Authentication.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aGVudGljYXRpb24ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/ContactUs.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdFVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/Counter.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291bnRlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/Gallery.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcR2FsbGVyeS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/LoadPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9hZFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/Menus.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWVudXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/Outlets.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3V0bGV0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/Sustainability.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3VzdGFpbmFiaWxpdHkucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Pages/Weather.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV2VhdGhlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-p6erghk3jk
+
+[C:/Users/robin.wilson/source/repos/BellsFishShop/BellsFishShop/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-4aq6pmctjf

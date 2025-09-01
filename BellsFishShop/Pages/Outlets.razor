@@ -1,0 +1,363 @@
+﻿@page "/Outlets/{outletRef}"
+@page "/Outlets"
+@using BellsFishShop.Models
+@using System.Net
+@inject HttpClient Http
+@inject IConfiguration configuration
+
+@if (errorMsg != null) 
+{
+    <div class="container-fluid Background2 p-5">
+        <div class="row">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md">
+                        <h1>
+                            @errorMsg
+                        </h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+else {
+    <div class="container-fluid Background2 p-5">
+        <div class="row">
+            <div class="container">
+                @if (outlet != null)
+                {
+                    <div class="row">
+                        <div class="col-md">
+                            <h1>
+                                @outlet.Title
+                            </h1>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-8">
+                            @OutletDetails
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <img src="/images/@outlet.Photo2" alt="@outlet.Title" class="img-fluid" />
+                        </div>
+                    </div>
+                }
+                else
+                {
+                    <div class="row">
+                        <div class="col-md">
+                            <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid p-5">
+        <div class="row">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md">
+                        <h3>
+                            Contact Details
+                        </h3>
+                        <div class="row">
+                            <div class="col-lg SpacerAfter">
+                                <h4>
+                                    <i class="fas fa-home"></i> Address
+                                </h4>
+
+                                @if (outlet != null)
+                                {
+                                    @if (outlet!.Address1 != null)
+                                    {
+                                        @outlet!.Address1
+
+                                        <br />
+                                    }
+
+                                    @if (outlet!.Address2 != null)
+                                    {
+                                        @outlet!.Address2 @:<br />
+                                    }
+
+                                    @if (outlet!.Address3 != null)
+                                    {
+                                        @outlet!.Address3 @:<br />
+                                    }
+
+                                    @if (outlet!.Address4 != null)
+                                    {
+                                        @outlet!.Address4 @:<br />
+                                    }
+
+                                    @if (outlet!.PostcodeOut != null)
+                                    {
+                                        @outlet!.PostcodeOut @outlet!.PostcodeIn
+                                    }
+                                }
+                                else
+                                {
+                                    <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                                }
+                            </div>
+                            <div class="col-lg">
+                                <h4>
+                                    <i class="far fa-comment-dots"></i> Contact
+                                </h4>
+                                @if (outlet != null)
+                                {
+                                    <a href="tel:@outlet.Tel"><i class="fas fa-phone"></i> @outlet.Tel</a>
+
+                                    <br />
+                                    <a href="mailto:@outlet.Email?subject=Website%20Enquiry%20@(outlet.Title.Replace(" ", "%20"))"><i class="fas fa-envelope"></i> @outlet.Email</a>
+                                }
+                                else
+                                {
+                                    <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                                }
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg">
+                                <div class="alert alert-primary" role="alert">
+                                    @if (outlet != null)
+                                    {
+                                        <p>To make a reservation please send an email to the address above or <a href="mailto:@outlet.Email?subject=Website%20Enquiry%20@(outlet.Title.Replace(" ", "%20"))">click here</a></p>
+                                    }
+                                    else
+                                    {
+                                        <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md">
+                        <h3>
+                            Opening Times
+                        </h3>
+                        <table class="table table-dark table-hover">
+                            <thead class="thead-dark">
+                                <tr>
+                                    <th scope="col">Day</th>
+                                    @if (outlet != null)
+                                    {
+                                        @if (outlet!.OpeningTimeVenueType1 != null)
+                                        {
+                                            <th scope="col">@outlet!.OpeningTimeVenueType1</th>
+                                        }
+
+                                        @if (outlet!.OpeningTimeVenueType2 != null)
+                                        {
+                                            <th scope="col">@outlet!.OpeningTimeVenueType2</th>
+                                        }
+                                    }
+                                    else
+                                    {
+                                        <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                                    }
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (outlet != null)
+                                {
+                                    @foreach (var day in outlet.OutletOpeningTime)
+                                    {
+                                        var dayClass = "";
+
+                                        if (day.DayID == GetCurrentDayNumber())
+                                        {
+                                            dayClass = "CurrentDay";
+                                        }
+                                        else
+                                        {
+                                            dayClass = "Day";
+                                        }
+
+                                        <tr class="@dayClass">
+                                            <td>@GetDayName(day.DayID)</td>
+                                            @if (outlet.OpeningTimeVenueType1 != null)
+                                            {
+                                                @if (day.OpeningTime1 != null)
+                                                {
+                                                    <td>@GetTime(day.OpeningTime1) - @GetTime(day.ClosingTime1)</td>
+                                                }
+                                                else
+                                                {
+                                                    <td>Closed</td>
+                                                }
+
+                                            }
+                                            else
+                                            {
+                                                //Don't create column
+                                            }
+
+                                            @if (outlet.OpeningTimeVenueType2 != null)
+                                            {
+                                                @if (day.OpeningTime2 != null)
+                                                {
+                                                    <td>@GetTime(day.OpeningTime2) - @GetTime(day.ClosingTime2)</td>
+                                                }
+                                                else
+                                                {
+                                                    <td>Closed</td>
+                                                }
+                                            }
+                                            else
+                                            {
+                                                //Don't create column
+                                            }
+                                        </tr>
+                                    }
+                                }
+                                else
+                                {
+                                    <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                                }
+                            </tbody>
+                        </table>
+                        <div class="alert alert-primary" role="alert">
+                            <p>
+                                Please note that last orders from the restaurant are 30 minutes before the closing time.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <form>
+        <div class="container-fluid Background2 p-5">
+            <div class="row">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md mb-3">
+                            <div class="alert alert-primary" role="alert">
+                                @if (outlet != null)
+                                {
+                                    <p>Please click here to send us an email: <a href="mailto:@outlet.Email?subject=Website%20Enquiry%20@(outlet.Title.Replace(" ", "%20"))"><i class="fas fa-envelope"></i> @outlet.Email</a></p>
+                                }
+                                else
+                                {
+                                    <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md mb-3">
+                            <h3><i class="far fa-address-card"></i> Your Contact Details</h3>
+
+                            <div class="mb-3">
+                                <label for="ContactName" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="ContactName" disabled>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="ContactEmail" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="ContactEmail" aria-describedby="ContactEmailHelp" disabled>
+                                <div id="ContactEmailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="ContactTel" class="form-label">Telephone</label>
+                                <input type="tel" class="form-control" id="ContactEmail" disabled>
+                            </div>
+                        </div>
+                        <div class="col-md d-flex flex-column mb-3">
+                            <h3><i class="fas fa-envelope-open-text"></i> Your Enquiry</h3>
+
+                            <div class="mb-3 flex-grow-1 d-flex flex-column">
+                                <label for="ContactComments" class="form-label">Comments</label>
+                                <textarea class="form-control flex-grow-1" id="ContactComments" rows="3" disabled></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md text-center">
+                            <button class="btn btn-primary btn-Bells" type="submit" disabled><i class="fa-solid fa-paper-plane"></i> Send Us Your Comments</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <div class="container-fluid Background1 p-5">
+        <div class="row">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md">
+                        <h1>
+                            Where We Are
+                        </h1>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md">
+                        @if (outlet != null)
+                        {
+                            <iframe src="@outlet.GoogleMapLink" class="Map" allowfullscreen></iframe>
+                        }
+                        else
+                        {
+                            <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter]
+    public string? outletRef { get; set; }
+
+    public string? errorMsg = null;
+
+    private Outlet? outlet;
+    private string? endpointOutlet;
+
+    protected override async Task OnInitializedAsync()
+    {
+        endpointOutlet = $"{configuration["APIEndpoint"]}/Outlet/Ref/{outletRef}";
+
+        try {
+            outlet = await Http.GetFromJsonAsync<Outlet>(endpointOutlet);
+        }
+        catch (HttpRequestException ex)
+        {
+            if (ex.Message.Contains(HttpStatusCode.Unauthorized.ToString()))
+            {
+                outlet = null;
+                errorMsg = $"You are not authorised to view this page";
+            }
+            else if (ex.Message.Contains("404 (Not Found)"))
+            {
+                outlet = null;
+                errorMsg = $"The venue \"{outletRef}\" does not exist";
+            }
+            else if (ex.Message.Contains("400 (Bad Request)"))
+            {
+                outlet = null;
+                errorMsg = "The venue requested is invalid";
+            }
+            else errorMsg = $"Error: {ex.Message}";
+        }
+    }
+
+    private string? GetDayName(int day) => Enum.GetName(typeof(DayOfWeek), day);
+
+    private int GetCurrentDayNumber() => (int)DateTime.Now.DayOfWeek;
+
+    private string? GetTime(DateTime? datetime) => datetime?.ToString("HH:mm") ?? "N/A";
+
+    MarkupString OutletDetails => (MarkupString)(outlet?.Details ?? "");
+}

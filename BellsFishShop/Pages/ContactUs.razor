@@ -1,0 +1,71 @@
+﻿@page "/ContactUs"
+
+<div class="container-fluid p-5">
+    <div class="row">
+        <div class="container">
+            <div class="row">
+                <div class="col-md">
+                    <h3><i class="far fa-comment-dots"></i> Contact</h3>
+
+                    <p>
+                        Please contact us with your enquiry using the form below or give us a ring on the number at the top of this page.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<form>
+<div class="container-fluid Background2 p-5">
+    <div class="row">
+        <div class="container">
+            <div class="row">
+                <div class="col-md mb-3">
+                    <div class="alert alert-primary" role="alert">
+                        Please click here to send us an email: <a href="mailto:bells@bellsfishshop.co.uk"><i class="fas fa-envelope"></i> bells@bellsfishshop.co.uk</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md mb-3">
+                    <h3><i class="far fa-address-card"></i> Your Contact Details</h3>
+
+                    <div class="mb-3">
+                        <label for="ContactName" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="ContactName" disabled>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="ContactEmail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="ContactEmail" aria-describedby="ContactEmailHelp" disabled>
+                        <div id="ContactEmailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="ContactTel" class="form-label">Telephone</label>
+                        <input type="tel" class="form-control" id="ContactEmail" disabled>
+                    </div>
+                </div>
+                <div class="col-md d-flex flex-column mb-3">
+                    <h3><i class="fas fa-envelope-open-text"></i> Your Enquiry</h3>
+
+                    <div class="mb-3 flex-grow-1 d-flex flex-column">
+                        <label for="ContactComments" class="form-label">Comments</label>
+                        <textarea class="form-control flex-grow-1" id="ContactComments" rows="3" disabled></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md text-center">
+                    <button class="btn btn-primary btn-Bells" type="submit"><i class="fa-solid fa-paper-plane" disabled></i> Send Us Your Comments</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</form>
+
+@code {
+
+}

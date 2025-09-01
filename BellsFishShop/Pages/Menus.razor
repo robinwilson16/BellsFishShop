@@ -1,0 +1,294 @@
+﻿@page "/Menus/{menuRef}"
+@page "/Menus/{menuRef}/{searchText}"
+@page "/Menus"
+@using BellsFishShop.Models
+@using System.Net
+@inject HttpClient Http
+@inject IConfiguration configuration
+@inject NavigationManager _navigationManager
+
+@if (errorMsg != null) 
+{
+    <div class="container-fluid Background2 p-5">
+        <div class="row">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md">
+                        <h1>
+                            @errorMsg
+                        </h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+else {
+    <div class="container-fluid Background2 p-5">
+        <div class="row">
+
+            <div class="container MenuContent">
+                <div class="row">
+                    <div class="col-md">
+                        <h3>
+                            Our @menu?.Title
+                        </h3>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md">
+                        <div class="input-group mb-3">
+                            <button class="btn btn-light" type="button" id="ButtonSearch" @onclick="MenuSearch"><i class="fas fa-search"></i></button>
+                            <input type="text" class="form-control" @bind="@searchText" @oninput="@((e) => { searchText=(string)(e.Value ?? "");})" @onkeydown="MenuSearchCheckKey" placeholder="Search our @menu?.Title here" aria-label="Search our @menu?.Title here">
+                            <button class="btn btn-dark btn-Bells" type="button" id="ButtonSearchClear" @onclick="MenuSearchClear"><i class="fas fa-eraser"></i> Clear</button>
+                        </div>
+                    </div>
+                </div>
+
+                @if (menu != null)
+                {
+                    @if (menu.MenuCategory != null)
+                    {
+                        @foreach (var cat in menu.MenuCategory)
+                        {
+                            <div class="row">
+                                <div class="col-md">
+                                    <h3>
+                                        @cat.Title
+                                        @if (cat.TitleExtra != null)
+                                        {
+                                            <small class="text-secondary">&nbsp;@cat.TitleExtra</small>
+                                        }
+                                        @if (cat.Description != null)
+                                        {
+                                            <br />
+                                            <small class="text-secondary">@CategoryDescription(cat.Description)</small>
+                                        }
+                                    </h3>
+                                </div>
+                            </div>
+                            <div class="row">
+                                
+                                @if (cat.MenuItem != null)
+                                {
+                                    int numItems = cat.MenuItem.Count;
+                                    int numGroups = 3;
+                                    int numItemsPerCol = (int)Math.Floor((decimal)((decimal)numItems / numGroups));
+
+                                    int numItemsInt = 100 * numItems; //Don't actually need to multipy here
+                                    int lowValue = numItemsInt / numGroups;
+                                    int highValue = lowValue + 1;
+                                    int numHighs = numItemsInt % numGroups;
+                                    int numLows = numGroups - numHighs;
+
+                                    int numItemsCol1 = numItemsPerCol;
+                                    int numItemsCol2 = numItemsPerCol;
+                                    int numItemsCol3 = numItemsPerCol;
+
+                                    if (numHighs >= 1)
+                                    {
+                                        numItemsCol1 = numItemsCol1 + 1;
+                                    }
+
+                                    if (numHighs >= 2)
+                                    {
+                                        numItemsCol2 = numItemsCol2 + 1;
+                                    }
+
+                                    if (numHighs >= 3)
+                                    {
+                                        numItemsCol3 = numItemsCol3 + 1;
+                                    }
+
+                                    @* Split into 3 lists of records  *@
+                                    ICollection<MenuItem> col1Items = cat.MenuItem.Take(numItemsCol1).ToList();
+                                    ICollection<MenuItem> col2Items = cat.MenuItem.Skip(numItemsCol1).Take(numItemsCol2).ToList();
+                                    ICollection<MenuItem> col3Items = cat.MenuItem.Skip(numItemsCol1 + numItemsCol2).ToList();
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <table class="table table-striped table-dark">
+                                            <tbody>
+
+                                                @foreach (var item in col1Items)
+                                                {
+                                                    <tr>
+                                                        <td>
+                                                            @item.Title
+                                                            @if (item.TitleExtra != null)
+                                                            {
+                                                                <small class="text-secondary">&nbsp;@ItemTagReplacements(item.TitleExtra)</small>
+                                                            }
+                                                            @if (cat.Description != null)
+                                                            {
+                                                                <br />
+                                                                <small class="text-secondary">@item.Description</small>
+                                                            }
+                                                        </td>
+                                                        <td class="text-end">@FormatPrice(item.Price)</td>
+                                                    </tr>
+                                                }
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <table class="table table-striped table-dark">
+                                            <tbody>
+
+                                                @foreach (var item in col2Items)
+                                                {
+                                                    <tr>
+                                                        <td>
+                                                            @item.Title
+                                                            @if (item.TitleExtra != null)
+                                                            {
+                                                                <small class="text-secondary">&nbsp;@ItemTagReplacements(item.TitleExtra)</small>
+                                                            }
+                                                            @if (cat.Description != null)
+                                                            {
+                                                                <br />
+                                                                <small class="text-secondary">@item.Description</small>
+                                                            }
+                                                        </td>
+                                                        <td class="text-end">@FormatPrice(item.Price)</td>
+                                                    </tr>
+                                                }
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <table class="table table-striped table-dark">
+                                            <tbody>
+
+                                                @foreach (var item in col3Items)
+                                                {
+                                                    <tr>
+                                                        <td>
+                                                            @item.Title
+                                                            @if (item.TitleExtra != null)
+                                                            {
+                                                                <small class="text-secondary">&nbsp;@ItemTagReplacements(item.TitleExtra)</small>
+                                                            }
+                                                            @if (cat.Description != null)
+                                                            {
+                                                                <br />
+                                                                <small class="text-secondary">@item.Description</small>
+                                                            }
+                                                        </td>
+                                                        <td class="text-end">@FormatPrice(item.Price)</td>
+                                                    </tr>
+                                                }
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                }
+       
+                            </div>
+                        }
+                    }
+                }
+                else
+                {
+                    <div class="row">
+                        <div class="col-md">
+                            <h1 class="text-center p-5"><i class="fa-solid fa-spinner fa-spin"></i></h1>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter]
+    public string? menuRef { get; set; }
+
+    [Parameter]
+    public string? searchText { get; set; }
+
+    public string? errorMsg = null;
+
+    private Menu? menu;
+    private MenuCategory? menuCategory;
+    private string? endpointMenu;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadMenu();
+    }
+
+    private async Task MenuSearchCheckKey(KeyboardEventArgs e)
+    {
+        if (e.Code == "Enter" || e.Code == "NumpadEnter")
+        {
+            await LoadMenu();
+        }
+    }
+
+    private async Task MenuSearch()
+    {
+        await LoadMenu();
+    }
+
+    private async Task MenuSearchClear()
+    {
+        searchText = null;
+        await LoadMenu();
+    }
+
+    private async Task LoadMenu()
+    {
+        if (searchText != null)
+        {
+            endpointMenu = $"{configuration["APIEndpoint"]}/Menu/Ref/{menuRef}/{searchText}";
+        }
+        else
+        {
+            endpointMenu = $"{configuration["APIEndpoint"]}/Menu/Ref/{menuRef}";
+        }
+
+        try
+        {
+            menu = await Http.GetFromJsonAsync<Menu>(endpointMenu);
+        }
+        catch (HttpRequestException ex)
+        {
+            if (ex.Message.Contains(HttpStatusCode.Unauthorized.ToString()))
+            {
+                menu = null;
+                errorMsg = $"You are not authorised to view this page";
+            }
+            else if (ex.Message.Contains("404 (Not Found)"))
+            {
+                menu = null;
+                errorMsg = $"The menu \"{menuRef}\" does not exist";
+            }
+            else if (ex.Message.Contains("400 (Bad Request)"))
+            {
+                menu = null;
+                errorMsg = "The menu requested is invalid";
+            }
+            else errorMsg = $"Error: {ex.Message}";
+        }
+    }
+
+    private string? FormatPrice(Decimal price) => price.ToString("C2") ?? "";
+
+    MarkupString CategoryDescription(string description) => (MarkupString)(description ?? "");
+
+    private MarkupString ItemTagReplacements(string itemText)
+    {
+        string replacedText = itemText;
+
+        replacedText = replacedText.Replace("(V)", "<span class=\"veg-vegetarian\"></span>");
+        replacedText = replacedText.Replace("(GF)", "<span class=\"glutenfree-gf1\"></span><span class=\"glutenfree-gf2\"></span>");
+
+        return (MarkupString)replacedText;
+    }
+}

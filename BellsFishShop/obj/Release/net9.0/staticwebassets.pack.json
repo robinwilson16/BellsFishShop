@@ -1,0 +1,2157 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\bin\\Release\\net9.0\\wwwroot\\_framework\\blazor.webassembly.js",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\obj\\Release\\net9.0\\scopedcss\\bundle\\BellsFishShop.styles.css",
+      "PackagePath": "staticwebassets\\BellsFishShop.styles.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\android-icon-144x144.png",
+      "PackagePath": "staticwebassets\\android-icon-144x144.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\android-icon-192x192.png",
+      "PackagePath": "staticwebassets\\android-icon-192x192.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\android-icon-36x36.png",
+      "PackagePath": "staticwebassets\\android-icon-36x36.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\android-icon-48x48.png",
+      "PackagePath": "staticwebassets\\android-icon-48x48.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\android-icon-72x72.png",
+      "PackagePath": "staticwebassets\\android-icon-72x72.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\android-icon-96x96.png",
+      "PackagePath": "staticwebassets\\android-icon-96x96.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-114x114.png",
+      "PackagePath": "staticwebassets\\apple-icon-114x114.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-120x120.png",
+      "PackagePath": "staticwebassets\\apple-icon-120x120.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-144x144.png",
+      "PackagePath": "staticwebassets\\apple-icon-144x144.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-152x152.png",
+      "PackagePath": "staticwebassets\\apple-icon-152x152.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-180x180.png",
+      "PackagePath": "staticwebassets\\apple-icon-180x180.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-57x57.png",
+      "PackagePath": "staticwebassets\\apple-icon-57x57.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-60x60.png",
+      "PackagePath": "staticwebassets\\apple-icon-60x60.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-72x72.png",
+      "PackagePath": "staticwebassets\\apple-icon-72x72.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-76x76.png",
+      "PackagePath": "staticwebassets\\apple-icon-76x76.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon-precomposed.png",
+      "PackagePath": "staticwebassets\\apple-icon-precomposed.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\apple-icon.png",
+      "PackagePath": "staticwebassets\\apple-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\appsettings.Development.json",
+      "PackagePath": "staticwebassets\\appsettings.Development.json"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\appsettings.json",
+      "PackagePath": "staticwebassets\\appsettings.json"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\browserconfig.xml",
+      "PackagePath": "staticwebassets\\browserconfig.xml"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\css\\Bells.css",
+      "PackagePath": "staticwebassets\\css\\Bells.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\favicon-16x16.png",
+      "PackagePath": "staticwebassets\\favicon-16x16.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\favicon-32x32.png",
+      "PackagePath": "staticwebassets\\favicon-32x32.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\favicon-96x96.png",
+      "PackagePath": "staticwebassets\\favicon-96x96.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\favicon.gif",
+      "PackagePath": "staticwebassets\\favicon.gif"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\fonts\\glutenfree.eot",
+      "PackagePath": "staticwebassets\\fonts\\glutenfree.eot"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\fonts\\glutenfree.svg",
+      "PackagePath": "staticwebassets\\fonts\\glutenfree.svg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\fonts\\glutenfree.ttf",
+      "PackagePath": "staticwebassets\\fonts\\glutenfree.ttf"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\fonts\\glutenfree.woff",
+      "PackagePath": "staticwebassets\\fonts\\glutenfree.woff"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\fonts\\vegetarian.eot",
+      "PackagePath": "staticwebassets\\fonts\\vegetarian.eot"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\fonts\\vegetarian.svg",
+      "PackagePath": "staticwebassets\\fonts\\vegetarian.svg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\fonts\\vegetarian.ttf",
+      "PackagePath": "staticwebassets\\fonts\\vegetarian.ttf"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\fonts\\vegetarian.woff",
+      "PackagePath": "staticwebassets\\fonts\\vegetarian.woff"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\icon-192.png",
+      "PackagePath": "staticwebassets\\icon-192.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\icon-512.png",
+      "PackagePath": "staticwebassets\\icon-512.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\BellsLogo.png",
+      "PackagePath": "staticwebassets\\images\\BellsLogo.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\BellsLogoAlt.png",
+      "PackagePath": "staticwebassets\\images\\BellsLogoAlt.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\BellsLogoBackground.png",
+      "PackagePath": "staticwebassets\\images\\BellsLogoBackground.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\BellsLogoBlack.png",
+      "PackagePath": "staticwebassets\\images\\BellsLogoBlack.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\BellsLogoBlackLrg.png",
+      "PackagePath": "staticwebassets\\images\\BellsLogoBlackLrg.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\BellsLogoNavbar.png",
+      "PackagePath": "staticwebassets\\images\\BellsLogoNavbar.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\BellsLogoNavbarOld.png",
+      "PackagePath": "staticwebassets\\images\\BellsLogoNavbarOld.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\FishAndChips.jpg",
+      "PackagePath": "staticwebassets\\images\\FishAndChips.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\FishAndChipsThumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\FishAndChipsThumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\FishSmall.gif",
+      "PackagePath": "staticwebassets\\images\\FishSmall.gif"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Framwellgate.jpg",
+      "PackagePath": "staticwebassets\\images\\Framwellgate.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\FramwellgatePhoto.jpg",
+      "PackagePath": "staticwebassets\\images\\FramwellgatePhoto.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\FramwellgateTopImg.jpg",
+      "PackagePath": "staticwebassets\\images\\FramwellgateTopImg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food1.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food10.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food10Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food10Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food11.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food11Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food11Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food12.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food12Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food12Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food13.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food13Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food13Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food14.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food14Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food14Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food15.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food15Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food15Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food16.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food16Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food16Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food17.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food17Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food17Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food18.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food18Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food18Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food19.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food19Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food19Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food1Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food1Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food2.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food20.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food20Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food20Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food21.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food21Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food21Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food22.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food22Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food22Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food23.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food23Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food23Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food24.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food24Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food24Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food25.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food25Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food25Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food26.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food26Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food26Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food27.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food27Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food27Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food28.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food28.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food28Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food28Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food29.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food29.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food29Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food29Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food2Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food2Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food3.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food30.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food30.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food30Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food30Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food31.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food31.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food31Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food31Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food3Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food3Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food4.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food4Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food4Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food5.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food5Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food5Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food6.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food6Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food6Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food7.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food7Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food7Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food8.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food8Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food8Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food9.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Food9Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Food9Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham01.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham01Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham01Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham02.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham02Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham02Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham03.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham03Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham03Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham04.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham04Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham04Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham05.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\Seaham05Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\Seaham05Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery01.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery01Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery01Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery02.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery02Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery02Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery03.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery03Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery03Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery04.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery04Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery04Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery05.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery05Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery05Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery06.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery06Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery06Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery07.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery07Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery07Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery08.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery08Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery08Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery09.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery09Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery09Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery10.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery10Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery10Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery11.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery11Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery11Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery12.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery12Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery12Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery13.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery13Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery13Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery14.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery14Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery14Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery15.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery15Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery15Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery16.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery16Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery16Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery17.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery17Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery17Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery18.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery18Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery18Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery19.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery19Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery19Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery20.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery20Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery20Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery21.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery21Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery21Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery22.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery22Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery22Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery23.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery23Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery23Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery24.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery24Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery24Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery25.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery25Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery25Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery26.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery26Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery26Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery27.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery27Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery27Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery28.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery28.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery28Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery28Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery29.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery29.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery29Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery29Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery30.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery30.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery30Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery30Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery31.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery31.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery31Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery31Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery32.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery32.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery32Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery32Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery33.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery33.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery33Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery33Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery34.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery34.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery34Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery34Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery35.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery35.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery35Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery35Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery36.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery36.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery36Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery36Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery37.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery37.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gallery\\gallery37Thumbnail.jpg",
+      "PackagePath": "staticwebassets\\images\\Gallery\\gallery37Thumbnail.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Gilesgate.jpg",
+      "PackagePath": "staticwebassets\\images\\Gilesgate.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\GilesgatePhoto.jpg",
+      "PackagePath": "staticwebassets\\images\\GilesgatePhoto.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\GilesgateTopImg.jpg",
+      "PackagePath": "staticwebassets\\images\\GilesgateTopImg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\IMG_9033.JPG",
+      "PackagePath": "staticwebassets\\images\\IMG_9033.JPG"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MarketPlace.jpg",
+      "PackagePath": "staticwebassets\\images\\MarketPlace.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MarketPlacePhoto.jpg",
+      "PackagePath": "staticwebassets\\images\\MarketPlacePhoto.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MarketPlacePhotoOld.jpg",
+      "PackagePath": "staticwebassets\\images\\MarketPlacePhotoOld.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MarketPlaceTopImg.jpg",
+      "PackagePath": "staticwebassets\\images\\MarketPlaceTopImg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuFood.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuFood.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Drinks01.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Drinks01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Drinks02.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Drinks02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Drinks03.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Drinks03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Drinks04.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Drinks04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food1.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food10.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food15.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food21.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food24.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food25.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food27.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food3.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food31.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food31.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\MenuImages\\Food4.jpg",
+      "PackagePath": "staticwebassets\\images\\MenuImages\\Food4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Seaham.jpg",
+      "PackagePath": "staticwebassets\\images\\Seaham.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\SeahamPhoto.jpg",
+      "PackagePath": "staticwebassets\\images\\SeahamPhoto.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\SeahamTopImg.jpg",
+      "PackagePath": "staticwebassets\\images\\SeahamTopImg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\Framwellgate1.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\Framwellgate1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\Framwellgate2-Faded.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\Framwellgate2-Faded.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\Framwellgate2.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\Framwellgate2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\Framwellgate3.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\Framwellgate3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\Framwellgate4.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\Framwellgate4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\Framwellgate5.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\Framwellgate5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\Framwellgate6.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\Framwellgate6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\Framwellgate7.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\Framwellgate7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\FramwellgateTW1.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\FramwellgateTW1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\FramwellgateTW2.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\FramwellgateTW2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\FramwellgateTW3.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\FramwellgateTW3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValley1.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValley1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValley2.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValley2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValley3.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValley3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValley4.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValley4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValley5.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValley5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValley6.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValley6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValley7.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValley7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValley8.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValley8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Slideshow-Main\\TeamValleyTW1.jpg",
+      "PackagePath": "staticwebassets\\images\\Slideshow-Main\\TeamValleyTW1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\TeamValley.jpg",
+      "PackagePath": "staticwebassets\\images\\TeamValley.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\TeamValleyPhoto.jpg",
+      "PackagePath": "staticwebassets\\images\\TeamValleyPhoto.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\TeamValleyTopImg.jpg",
+      "PackagePath": "staticwebassets\\images\\TeamValleyTopImg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\Washington.jpg",
+      "PackagePath": "staticwebassets\\images\\Washington.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\WashingtonPhoto.jpg",
+      "PackagePath": "staticwebassets\\images\\WashingtonPhoto.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\WashingtonTopImg.jpg",
+      "PackagePath": "staticwebassets\\images\\WashingtonTopImg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\WoodBackground.jpg",
+      "PackagePath": "staticwebassets\\images\\WoodBackground.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\WoodBackground1.jpg",
+      "PackagePath": "staticwebassets\\images\\WoodBackground1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\WoodBackground2.jpg",
+      "PackagePath": "staticwebassets\\images\\WoodBackground2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\001-diet.png",
+      "PackagePath": "staticwebassets\\images\\emails\\001-diet.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\002-play-button.png",
+      "PackagePath": "staticwebassets\\images\\emails\\002-play-button.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\003-recipe-book.png",
+      "PackagePath": "staticwebassets\\images\\emails\\003-recipe-book.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\Comments.png",
+      "PackagePath": "staticwebassets\\images\\emails\\Comments.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\FramwellgateHeader.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\FramwellgateHeader.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\User.png",
+      "PackagePath": "staticwebassets\\images\\emails\\User.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\bg_1.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\bg_1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\bg_2.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\bg_2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\bg_3.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\bg_3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\bg_4.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\bg_4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\bg_5.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\bg_5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\bg_6.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\bg_6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\blog-1.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\blog-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\blog-2.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\blog-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\menu-1.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\menu-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\menu-2.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\menu-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\person_1.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\person_1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\images\\emails\\person_2.jpg",
+      "PackagePath": "staticwebassets\\images\\emails\\person_2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_accordion.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_accordion.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_alert.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_badge.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_badge.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_breadcrumb.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_breadcrumb.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_button-group.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_button-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_buttons.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_card.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_card.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_carousel.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_carousel.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_close.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_close.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_containers.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_containers.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_dropdown.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_forms.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_functions.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_functions.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_grid.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_helpers.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_helpers.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_images.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_images.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_list-group.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_list-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_maps.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_maps.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_mixins.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_mixins.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_modal.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_modal.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_nav.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_nav.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_navbar.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_offcanvas.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_offcanvas.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_pagination.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_placeholders.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_placeholders.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_popover.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_popover.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_progress.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_progress.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_reboot.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_reboot.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_root.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_root.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_spinners.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_spinners.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_tables.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_tables.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_toasts.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_toasts.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_tooltip.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_tooltip.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_transitions.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_transitions.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_type.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_type.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_utilities.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_variables-dark.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_variables-dark.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\bootstrap-grid.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\bootstrap-grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\bootstrap-reboot.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\bootstrap-reboot.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\bootstrap-utilities.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\bootstrap-utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\bootstrap.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\bootstrap.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_floating-labels.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_floating-labels.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_form-check.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_form-check.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_form-control.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_form-control.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_form-range.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_form-range.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_form-select.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_form-select.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_form-text.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_form-text.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_input-group.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_input-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_labels.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_labels.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\forms\\_validation.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\forms\\_validation.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_clearfix.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_clearfix.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_color-bg.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_color-bg.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_colored-links.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_colored-links.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_focus-ring.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_focus-ring.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_icon-link.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_icon-link.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_position.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_position.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_ratio.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_ratio.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_stacks.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_stacks.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_stretched-link.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_stretched-link.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_text-truncation.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_text-truncation.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_visually-hidden.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_visually-hidden.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\helpers\\_vr.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\helpers\\_vr.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_alert.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_backdrop.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_backdrop.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_banner.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_banner.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_border-radius.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_border-radius.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_box-shadow.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_box-shadow.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_breakpoints.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_breakpoints.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_caret.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_caret.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_clearfix.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_clearfix.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_color-mode.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_color-mode.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_color-scheme.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_color-scheme.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_container.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_container.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_deprecate.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_deprecate.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_forms.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_gradients.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_gradients.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_grid.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_image.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_image.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_list-group.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_list-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_lists.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_lists.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_pagination.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_reset-text.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_reset-text.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_resize.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_resize.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_table-variants.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_table-variants.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_text-truncate.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_text-truncate.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_transition.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_transition.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_utilities.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\mixins\\_visually-hidden.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\mixins\\_visually-hidden.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\utilities\\_api.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\utilities\\_api.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\bootstrap\\scss\\vendor\\_rfs.scss",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\scss\\vendor\\_rfs.scss"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\all.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\all.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\all.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\all.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\brands.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\brands.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\brands.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\brands.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\fontawesome.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\fontawesome.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\fontawesome.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\fontawesome.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\regular.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\regular.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\regular.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\regular.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\solid.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\solid.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\solid.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\solid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\svg-with-js.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\svg-with-js.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\svg-with-js.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\svg-with-js.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\v4-font-face.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\v4-font-face.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\v4-font-face.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\v4-font-face.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\v4-shims.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\v4-shims.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\v4-shims.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\v4-shims.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\v5-font-face.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\v5-font-face.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\css\\v5-font-face.min.css",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\css\\v5-font-face.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\all.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\all.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\all.min.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\all.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\brands.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\brands.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\brands.min.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\brands.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\conflict-detection.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\conflict-detection.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\conflict-detection.min.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\conflict-detection.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\fontawesome.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\fontawesome.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\fontawesome.min.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\fontawesome.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\regular.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\regular.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\regular.min.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\regular.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\solid.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\solid.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\solid.min.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\solid.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\v4-shims.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\v4-shims.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\js\\v4-shims.min.js",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\js\\v4-shims.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\sprites\\brands.svg",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\sprites\\brands.svg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\sprites\\regular.svg",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\sprites\\regular.svg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\sprites\\solid.svg",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\sprites\\solid.svg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\webfonts\\fa-brands-400.ttf",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\webfonts\\fa-brands-400.ttf"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\webfonts\\fa-brands-400.woff2",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\webfonts\\fa-brands-400.woff2"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\webfonts\\fa-regular-400.ttf",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\webfonts\\fa-regular-400.ttf"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\webfonts\\fa-regular-400.woff2",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\webfonts\\fa-regular-400.woff2"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\webfonts\\fa-solid-900.ttf",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\webfonts\\fa-solid-900.ttf"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\webfonts\\fa-solid-900.woff2",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\webfonts\\fa-solid-900.woff2"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\webfonts\\fa-v4compatibility.ttf",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\webfonts\\fa-v4compatibility.ttf"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\font-awesome\\webfonts\\fa-v4compatibility.woff2",
+      "PackagePath": "staticwebassets\\lib\\font-awesome\\webfonts\\fa-v4compatibility.woff2"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lg-fb-comment-box.css",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lg-fb-comment-box.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lg-fb-comment-box.css.map",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lg-fb-comment-box.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lg-fb-comment-box.min.css",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lg-fb-comment-box.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lg-transitions.css",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lg-transitions.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lg-transitions.css.map",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lg-transitions.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lg-transitions.min.css",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lg-transitions.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lightgallery.css",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lightgallery.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lightgallery.css.map",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lightgallery.css.map"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\css\\lightgallery.min.css",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\css\\lightgallery.min.css"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\fonts\\lg.svg",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\fonts\\lg.svg"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\fonts\\lg.ttf",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\fonts\\lg.ttf"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\fonts\\lg.woff",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\fonts\\lg.woff"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\img\\loading.gif",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\img\\loading.gif"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\img\\video-play.png",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\img\\video-play.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\img\\vimeo-play.png",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\img\\vimeo-play.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\img\\youtube-play.png",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\img\\youtube-play.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\js\\lightgallery.js",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\js\\lightgallery.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\lightgallery-js\\js\\lightgallery.min.js",
+      "PackagePath": "staticwebassets\\lib\\lightgallery-js\\js\\lightgallery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\plugins\\animation.gsap.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\plugins\\animation.gsap.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\plugins\\animation.gsap.min.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\plugins\\animation.gsap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\plugins\\animation.velocity.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\plugins\\animation.velocity.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\plugins\\animation.velocity.min.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\plugins\\animation.velocity.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\plugins\\debug.addindicators.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\plugins\\debug.addindicators.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\plugins\\debug.addindicators.min.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\plugins\\debug.addindicators.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\plugins\\jquery.scrollmagic.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\plugins\\jquery.scrollmagic.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\plugins\\jquery.scrollmagic.min.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\plugins\\jquery.scrollmagic.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\scrollmagic.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\scrollmagic.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\lib\\scrollmagic\\scrollmagic.min.js",
+      "PackagePath": "staticwebassets\\lib\\scrollmagic\\scrollmagic.min.js"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\manifest.json",
+      "PackagePath": "staticwebassets\\manifest.json"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\manifest.webmanifest",
+      "PackagePath": "staticwebassets\\manifest.webmanifest"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\ms-icon-144x144.png",
+      "PackagePath": "staticwebassets\\ms-icon-144x144.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\ms-icon-150x150.png",
+      "PackagePath": "staticwebassets\\ms-icon-150x150.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\ms-icon-310x310.png",
+      "PackagePath": "staticwebassets\\ms-icon-310x310.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\ms-icon-70x70.png",
+      "PackagePath": "staticwebassets\\ms-icon-70x70.png"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\sample-data\\weather.json",
+      "PackagePath": "staticwebassets\\sample-data\\weather.json"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\sounds\\confirm.wav",
+      "PackagePath": "staticwebassets\\sounds\\confirm.wav"
+    },
+    {
+      "Id": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShop\\BellsFishShop\\wwwroot\\sounds\\error.wav",
+      "PackagePath": "staticwebassets\\sounds\\error.wav"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.BellsFishShop.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.BellsFishShop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.build.BellsFishShop.props",
+      "PackagePath": "build\\BellsFishShop.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.BellsFishShop.props",
+      "PackagePath": "buildMultiTargeting\\BellsFishShop.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.buildTransitive.BellsFishShop.props",
+      "PackagePath": "buildTransitive\\BellsFishShop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
